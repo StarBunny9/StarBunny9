@@ -7,4 +7,4 @@ Below you can find some of my relevant projects. If you want to see more from me
 - [itch.io](https://xstarbunnyx.itch.io/)
 - [LinkedIn](https://www.linkedin.com/in/ren%C3%A9-hammink-a2131b357/)
 - [ArtStation](https://starbunny.artstation.com/)
-- [Resume](/OnePageResume.pdf)
+- [Resume](/CV.pdf)
